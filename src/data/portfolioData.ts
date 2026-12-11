@@ -194,7 +194,7 @@ export const PROFILE: ProfileData = {
   github: 'https://github.com/Ahmad-Haassan',
   githubHandle: '@Ahmad-Haassan',
   linkedin: 'https://www.linkedin.com/in/ahmadhassan512/',
-  livePortfolio: 'https://ahmad-portfolio-olive-nine.vercel.app/',
+  livePortfolio: 'https://urlclipper.com/qLDVW6',
   avatar: '/avatar.png',
   portraitCaption: 'Lahore · BSCS @ NIIT',
   aboutParagraphs: [
@@ -532,7 +532,7 @@ export const DOORS: DoorConfig[] = [
           'Deep-dive technical case studies for ShopLens, JARVIS, GHOST, and WhatsApp Business Agent.',
         ],
         githubUrl: 'https://github.com/Ahmad-Haassan/ahmad-portfolio',
-        liveUrl: 'https://ahmad-portfolio-olive-nine.vercel.app/',
+        liveUrl: 'https://urlclipper.com/qLDVW6',
         screenshotUrl:
           'https://raw.githubusercontent.com/Ahmad-Haassan/ahmad-portfolio/master/public/showcase/portfolio_showcase.png',
         mockupType: 'browser',
@@ -927,7 +927,7 @@ export const CV_DATA: CvData = {
     altEmail: 'ahmadd557125@gmail.com',
     github: 'https://github.com/Ahmad-Haassan',
     linkedin: 'https://www.linkedin.com/in/ahmadhassan512/',
-    livePortfolio: 'https://ahmad-portfolio-olive-nine.vercel.app/',
+    livePortfolio: 'https://urlclipper.com/qLDVW6',
     location: 'Lahore, Punjab, Pakistan',
     openToWork: 'Lahore · Remote & Hybrid',
   },

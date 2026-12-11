@@ -1,5 +1,7 @@
 # Ahmad Hassan — Interactive Studio Portfolio
 
+**Live Portfolio:** [https://urlclipper.com/qLDVW6](https://urlclipper.com/qLDVW6)
+
 An interactive, motion-driven web portfolio built with React, TypeScript, Vite, Tailwind CSS, Framer Motion, and Lenis.
 
 ## Key Features
