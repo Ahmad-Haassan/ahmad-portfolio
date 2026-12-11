@@ -1,136 +1,35 @@
-<div align="center">
+# Ahmad Hassan — Interactive Studio Portfolio
 
-# Ahmad Hassan — Developer Platform
-### *Computer Science Student @ NASTP Institute of Information Technology (NIIT)*
+An interactive, motion-driven web portfolio built with React, TypeScript, Vite, Tailwind CSS, Framer Motion, and Lenis.
 
-[![Next.js](https://img.shields.io/badge/Next.js-16.4-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19.3-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Motion](https://img.shields.io/badge/Motion-React-yellow?style=for-the-badge&logo=framer&logoColor=black)](https://motion.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](./LICENSE)
+## Key Features
 
-<br />
+- **Dual-Theme Brass Pull-Cord Switch**: Tactile light/dark mode transition powered by an interactive physical brass pull-cord switch.
+- **3D Spiral Flip Notepad**: Interactive spiral-bound studio notepad with realistic 3D page-flipping physics.
+- **4 Interactive 3D Arched Doors**: Architectural portal doors with smooth walkthrough transitions into dedicated portfolio sections.
+- **Sticky Project Card Deck**: Scroll-choreographed stacked project cards showcasing featured work with smooth depth transitions.
+- **LinkedIn + GitHub Synced Printable CV**: Up-to-date resume view aligned with verified LinkedIn and GitHub profiles, formatted cleanly for printing/PDF export.
+- **Ambient Timeline**: Animated career and engineering milestone timeline with subtle motion polish.
+- **Vanguard Jet Arcade Mini-Game**: Built-in interactive arcade shooter mini-game for visitors to play directly inside the portfolio.
 
-<p align="center">
-  A modern developer portfolio designed to present technical engineering projects, systems architecture, active prototypes and AI workflows through an interactive interface.
-</p>
+## Tech Stack
 
-[**Explore Live Demo**](https://urlclipper.com/tGgTE0) • [**Report Bug**](https://github.com/Ahmad-Haassan/ahmad-portfolio/issues) • [**Request Feature**](https://github.com/Ahmad-Haassan/ahmad-portfolio/issues)
+- **Framework**: React 19 + TypeScript + Vite
+- **Styling**: Tailwind CSS v4
+- **Motion & Smooth Scrolling**: Framer Motion, Lenis
+- **Icons**: Lucide React
 
-<br />
+## Local Setup
 
-![Ahmad Hassan Portfolio Showcase](./public/showcase/portfolio_showcase.png)
+```bash
+# Install dependencies
+npm install
 
-</div>
+# Start the development server
+npm run dev
 
----
-
-## Key Architecture & Features
-
-### 1. Interactive Developer Dashboard
-- **Live Telemetry & Status**: Transparent view into active learning roadmaps, explored frameworks and prototype lifecycles without arbitrary skill metrics.
-- **Philosophy of Iteration**: Tracks practical implementations bridging computer science foundations (Data Structures, Algorithms, OS, Networks) to production software.
-
-### 2. Deep-Dive Project Case Studies
-- **ShopLens**: Autonomous product research, price normalization and review sentiment engine.
-- **JARVIS & GHOST**: Desktop assistant and remote control prototypes built with speech recognition, WebRTC and OS event routing.
-- **WhatsApp Business Automation**: Webhook message dispatching, intent routing and conversational AI response flows.
-- **Interactive Modals**: System architecture diagrams, technology tags and direct repository links.
-
-### 3. Command Palette (`Cmd + K` / `Ctrl + K`)
-- Instant keyboard-driven navigation across sections, external profiles, resume inspection and direct contact dispatchers.
-
-### 4. Built-In AI Portfolio Assistant
-- Integrated conversational assistant trained on technical competencies, project milestones and contact preferences.
-
-### 5. Aesthetic & UX Engineering
-- Clean dark aesthetic with subtle neon accents (`#A3FF12` Lime, `#00D9FF` Cyan and `#9B51E0` Purple).
-- Smooth physics-based micro-interactions powered by `motion/react`.
-- Fully responsive across ultra-wide monitors, laptops, tablets and mobile devices.
-
----
-
-## 🛠️ Technology Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Framework** | [Next.js 16 (App Router)](https://nextjs.org/) |
-| **Core Library** | [React 19](https://react.dev/) |
-| **Language** | [TypeScript 5](https://www.typescriptlang.org/) |
-| **Styling** | [Tailwind CSS v4](https://tailwindcss.com/) + Custom Glassmorphism Utilities |
-| **Animations** | [Motion (Framer Motion v14)](https://motion.dev/) |
-| **Icons** | [Lucide React](https://lucide.dev/) |
-| **Version Control** | Git + GitHub CLI |
-
----
-
-## 📂 Project Structure
-
-```text
-ahmad-portfolio/
-├── .agents/                    # Autonomous developer rules & workflow automation
-│   └── rules/
-│       └── ship_workflow.md    # Automated conventional commit & devlog protocol
-├── public/                     # Static media & showcase assets
-│   └── showcase/
-│       └── portfolio_showcase.png
-├── src/
-│   ├── app/                    # Next.js App Router pages and API routes
-│   │   ├── api/chat/           # Portfolio Assistant AI endpoint
-│   │   ├── layout.tsx          # Root layout & global metadata
-│   │   └── page.tsx            # Main digital command center interface
-│   ├── components/
-│   │   ├── assistant/          # Conversational AI assistant components
-│   │   ├── layout/             # Navbar, Footer, Background canvas effects
-│   │   ├── projects/           # Case studies, project cards and metrics
-│   │   ├── sections/           # Hero, Dashboard, Skills, About, Journey
-│   │   └── ui/                 # Command Palette, GlassCard, Modals, Buttons
-│   └── lib/                    # Project datasets, telemetry state and utils
-├── LICENSE                     # MIT Open Source License
-├── package.json
-└── tsconfig.json
+# Build for production
+npm run build
 ```
 
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js `18.x` or higher
-- npm, pnpm, or yarn
-
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/Ahmad-Haassan/ahmad-portfolio.git
-   cd ahmad-portfolio
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Run local development server:**
-   ```bash
-   npm run dev
-   ```
-
-4. **Open in browser:**
-   Navigate to https://urlclipper.com/tGgTE0 to view the live build.
-
----
-
-## 📬 Connect & Collaborate
-
-- **GitHub**: [@Ahmad-Haassan](https://github.com/Ahmad-Haassan)
-- **Email**: [ahmadd557125@gmail.com](mailto:ahmadd557125@gmail.com)
-- **LinkedIn**: [Connect with Ahmad](https://linkedin.com)
-
----
-
-## 📄 License
-
-This project is open-source and available under the [MIT License](./LICENSE).
+You can also preview the production bundle locally with `npm run preview`.
